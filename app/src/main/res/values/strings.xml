@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">DevPilot</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_workspace">Workspace</string>
+    <string name="nav_monitor">Monitor</string>
+    <string name="nav_hub">Hub</string>
+    <string name="cd_app_logo">DevPilot mascot logo</string>
+    <string name="cd_hero_banner">DevPilot autonomous agent workstation illustration</string>
+    <string name="cd_send_message">Send prompt to agent</string>
+    <string name="cd_stop_agent">Stop active agent run</string>
+    <string name="cd_new_session">Start new chat session</string>
+    <string name="cd_open_drawer">Open sessions list</string>
+    <string name="cd_browser_back">Navigate back</string>
+    <string name="cd_browser_forward">Navigate forward</string>
+    <string name="cd_browser_reload">Reload web page</string>
+    <string name="cd_run_command">Run sandboxed terminal command</string>
+    <string name="cd_clear_logs">Clear audit logs</string>
+    <string name="cd_export_logs">Export audit logs</string>
+    <string name="cd_unlock_vault">Unlock local vault</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "DevPilot",
+  "description": "Strictly on-device autonomous Android AI coding agent with multimodal vision UI analysis, full Claude-compatible Skills & MCP support, universal API providers, auto-model routing, embedded browser, and sandboxed terminal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
